@@ -139,7 +139,7 @@ further automating the process. For reference see
 
 - [AI Prompt Examples: Powerpoint Presentation](https://byandell.github.io/Documentation/prompts/#powerpoint-presentation)
 - [PowerPoint prompt](https://byandell.github.io/Documentation/prompts/powerpoint.html)
-- [Hsp90 demo repo](https://github.com/AttieLab-Systems-Genetics/Hsp90/) (with prompts for PowerPoint and Data Update)
+- [Hsp90 demo repo](https://github.com/AttieLab-Systems-Genetics/Hsp90/tree/main/GTT) (with prompts for PowerPoint and Data Update)
 
 ### Thinking Big
 
