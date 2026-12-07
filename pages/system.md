@@ -25,6 +25,7 @@ among projects that have intrigued me for decades.
 
 Here are some links to other organizations that define "systems thinking".
 
+- [Habits of a Systems Thinker](https://thinkingtoolsstudio.waterscenterst.org/cards)
 - [Systems thinking as a systems approach](https://www.sciencedirect.com/science/article/pii/S1877050915002860)
 - [Systems thinking--what, why, when, where and how?](https://thesystemsthinker.com/systems-thinking-what-why-when-where-and-how/)
 - [6 Fundamental Concepts of Systems Thinking](https://medium.com/disruptive-design/tools-for-systems-thinkers-the-6-fundamental-concepts-of-systems-thinking-379cdac3dc6a)
@@ -40,5 +41,3 @@ Here are some links to other organizations that define "systems thinking".
 - [Video on Systems Thinking](https://www.youtube.com/watch?v=FW6MXqzeg7M)
 - [Amazon books on Systems Thinking](https://www.amazon.com/s?k=systems+thinking)
 - [Ecosystem Engineering (ScienceDirect)](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/ecosystem-engineering)
-
-

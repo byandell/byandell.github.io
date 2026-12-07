@@ -27,7 +27,7 @@ and connecting with others and the world around me.
   - [Sharing Prompts instead of Code](#sharing-prompts-instead-of-code)
   - [Thinking Big](#thinking-big)
 - [My Projects](#my-projects)
-  - [Document Digital Tools](#document-digital-tools)
+  - [Document Tools](#document-tools)
   - [Systems Genetics](#systems-genetics)
   - [Environmental Systems](#environmental-systems)
   - [Systems Ethology](#systems-ethology)
@@ -54,7 +54,7 @@ conversation with the AI model
 (so far, mainly [Gemini 3 Flash](https://gemini.google.com/share/128669714867))
 in which I am learning to guide with words rather than grapple with code.
 For more about AI agents see
-[Artificial Intelligence (AI) References](https://byandell.github.io/Documentation/AI.html).
+[Artificial Intelligence (AI) References](https://byandell.github.io/DocumentTools/AI.html).
 
 Another aspect of collaboration involves other people.
 I have started talking with long-time colleague
@@ -77,7 +77,7 @@ or it might help in developing a detailed prompt.
 ## Collaborating in Teams
 
 How is AI evolving the way people collaborate in teams?
-[Most articles about AI](https://byandell.github.io/Documentation/AI.html)
+[Most articles about AI](https://byandell.github.io/DocumentTools/AI.html)
 focus on its impact on isolation;
 I prefer to think about the other side of the coin: collaboration.
 My goal is to help guide and shape some of that collaboration within teams
@@ -137,8 +137,8 @@ which meant the master "machine friendly" data file needed to be updated.
 I came up with a natural language prompt to do this quickly,
 further automating the process. For reference see
 
-- [AI Prompt Examples: Powerpoint Presentation](https://byandell.github.io/Documentation/prompts/#powerpoint-presentation)
-- [PowerPoint prompt](https://byandell.github.io/Documentation/prompts/powerpoint.html)
+- [AI Prompt Examples: Powerpoint Presentation](https://byandell.github.io/DocumentTools/prompts/#powerpoint-presentation)
+- [PowerPoint prompt](https://byandell.github.io/DocumentTools/prompts/powerpoint.html)
 - [Hsp90 demo repo](https://github.com/AttieLab-Systems-Genetics/Hsp90/tree/main/GTT) (with prompts for PowerPoint and Data Update)
 
 ### Thinking Big
@@ -175,19 +175,19 @@ Claude Code is the current innovation leader, but Gemini has the advantage of a
 license with UW-Madison that protects AI conversations from being harvested to
 “improve” their models.
 See more at
-[Artificial Intelligence (AI) References](https://byandell.github.io/Documentation/AI.html).
+[Artificial Intelligence (AI) References](https://byandell.github.io/DocumentTools/AI.html).
 
 ## My Projects
 
 Here are some of my projects that I would like to evolve in coming months posed as questions. These all have presence on GitHub; while many involved coding, some are more writing projects.
 
-- [Document Digital Tools](#document-digital-tools)
+- [Document Tools](#document-tools)
 - [Systems Genetics](#systems-genetics)
 - [Environmental Systems](#environmental-systems)
 - [Systems Ethology](#systems-etholog y)
 - [Personal Photographs](#personal-photographs)
 
-### [Document Digital Tools](https://github.com/byandell/Documentation)
+### [Document Tools](https://github.com/byandell/DocumentTools)
 
 How can we develop tools to document and share our work?
 This is my effort to pull together a collection of resources, or tools,
@@ -198,17 +198,17 @@ is an evolving project.
 
 Plans include:
 
-- [Document Digital Tools](https://github.com/byandell/Documentation/)
+- [Document Tools](https://github.com/byandell/DocumentTools/)
   - incorporate [R for Teams in the Data Sciences](https://github.com/UW-Madison-DataScience/R_for_data_sciences) material into this repo and profile.
   This will involve some careful planning (such as developing an AI Implementation Plan) to update that material and interleave
   it with what I have organized anew.
-  - Expand out [AI section](https://byandell.github.io/Documentation/AI/) using material I am learning from collaborators. This includes exploring how to design a useful harness and orchestrate agentic AI, notably how they are using Claude Code
+  - Expand out [AI section](https://byandell.github.io/DocumentTools/AI/) using material I am learning from collaborators. This includes exploring how to design a useful harness and orchestrate agentic AI, notably how they are using Claude Code
   or other platforms.
-  - Expand [GitHub Pages](https://byandell.github.io/Documentation/github) to use GitHub Actions and embeded images and documents.
+  - Expand [GitHub Pages](https://byandell.github.io/DocumentTools/github) to use GitHub Actions and embeded images and documents.
   - Add section on data sovereignty and open science relevant to my collaborations with Indigenous and other communities.
 - [geyser](https://byandell.github.io/geyser/)
   - turn profile page into a reveal of whole repo in similar way to the
-[Document Digital Tools](https://github.com/byandell/Documentation/) profile page.
+[Document Tools](https://github.com/byandell/DocumentTools) profile page.
 
 ### [Systems Genetics](https://github.com/byandell-sysgen)
 
@@ -242,7 +242,7 @@ How can we better train young researchers to jump into this space to address the
 My resources include
 
 - [geyser](https://github.com/byandell/geyser)
-  - Improve tutorial materials (see [Document Digital Tools](#document-digital-tools) above)
+  - Improve tutorial materials (see [Document Tools](#document-tools) above)
 - [landmapyr](https://github.com/byandell-envsys/landmapyr)
   - Develop tutorial for census and territory
   - [Translate Python modules into R](https://github.com/byandell-envsys/landmapyr/blob/main/notes/transR.md).
@@ -287,4 +287,4 @@ In addition, I have a collection of family photographs.
 The challenge is how to organize these well,
 including digitizing some early material.
 
-_Updated on February 20, March 16-30, June 7-8 and July 3, 2026._
+_Updated on February 20, March 16-30, June 7-8, July 3 and December 7, 2026._
