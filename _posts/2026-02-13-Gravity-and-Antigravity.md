@@ -54,7 +54,7 @@ conversation with the AI model
 (so far, mainly [Gemini 3 Flash](https://gemini.google.com/share/128669714867))
 in which I am learning to guide with words rather than grapple with code.
 For more about AI agents see
-[Artificial Intelligence (AI) References](https://byandell.github.io/DocumentTools/AI.html).
+[Document Tools: AI (Artificial Intelligence)](https://byandell.github.io/DocumentTools/AI.html).
 
 Another aspect of collaboration involves other people.
 I have started talking with long-time colleague
@@ -77,8 +77,8 @@ or it might help in developing a detailed prompt.
 ## Collaborating in Teams
 
 How is AI evolving the way people collaborate in teams?
-[Most articles about AI](https://byandell.github.io/DocumentTools/AI.html)
-focus on its impact on isolation;
+[Document Tools: AI (Artificial Intelligence)](https://byandell.github.io/DocumentTools/AI.html)
+references focus on its impact on isolation;
 I prefer to think about the other side of the coin: collaboration.
 My goal is to help guide and shape some of that collaboration within teams
 shaped by AI.
@@ -175,7 +175,7 @@ Claude Code is the current innovation leader, but Gemini has the advantage of a
 license with UW-Madison that protects AI conversations from being harvested to
 “improve” their models.
 See more at
-[Artificial Intelligence (AI) References](https://byandell.github.io/DocumentTools/AI.html).
+[Document Tools: AI (Artificial Intelligence)](https://byandell.github.io/DocumentTools/AI.html).
 
 ## My Projects
 
@@ -202,7 +202,7 @@ Plans include:
   - incorporate [R for Teams in the Data Sciences](https://github.com/UW-Madison-DataScience/R_for_data_sciences) material into this repo and profile.
   This will involve some careful planning (such as developing an AI Implementation Plan) to update that material and interleave
   it with what I have organized anew.
-  - Expand out [AI section](https://byandell.github.io/DocumentTools/AI/) using material I am learning from collaborators. This includes exploring how to design a useful harness and orchestrate agentic AI, notably how they are using Claude Code
+  - Expand out [Document Tools: AI (Artificial Intelligence)](https://byandell.github.io/DocumentTools/AI/) using material I am learning from collaborators. This includes exploring how to design a useful harness and orchestrate agentic AI, notably how they are using Claude Code
   or other platforms.
   - Expand [GitHub Pages](https://byandell.github.io/DocumentTools/github) to use GitHub Actions and embeded images and documents.
   - Add section on data sovereignty and open science relevant to my collaborations with Indigenous and other communities.
