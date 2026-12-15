@@ -54,7 +54,7 @@ conversation with the AI model
 (so far, mainly [Gemini 3 Flash](https://gemini.google.com/share/128669714867))
 in which I am learning to guide with words rather than grapple with code.
 For more about AI agents see
-[Document Tools: AI (Artificial Intelligence)](https://byandell.github.io/DocumentTools/AI.html).
+[Document Tools: AI (Artificial Intelligence)](https://byandell.github.io/DocumentTools/AI/).
 
 Another aspect of collaboration involves other people.
 I have started talking with long-time colleague
@@ -77,7 +77,7 @@ or it might help in developing a detailed prompt.
 ## Collaborating in Teams
 
 How is AI evolving the way people collaborate in teams?
-[Document Tools: AI (Artificial Intelligence)](https://byandell.github.io/DocumentTools/AI.html)
+[Document Tools: AI (Artificial Intelligence)](https://byandell.github.io/DocumentTools/AI/)
 references focus on its impact on isolation;
 I prefer to think about the other side of the coin: collaboration.
 My goal is to help guide and shape some of that collaboration within teams
@@ -137,8 +137,8 @@ which meant the master "machine friendly" data file needed to be updated.
 I came up with a natural language prompt to do this quickly,
 further automating the process. For reference see
 
-- [AI Prompt Examples: Powerpoint Presentation](https://byandell.github.io/DocumentTools/prompts/#powerpoint-presentation)
-- [PowerPoint prompt](https://byandell.github.io/DocumentTools/prompts/powerpoint.html)
+- [AI Prompt Examples: Powerpoint Presentation](https://byandell.github.io/DocumentTools/prompts/quarto/#2-automated-powerpoint-deck-generation-from-r-pipelines)
+- [PowerPoint prompt](https://byandell.github.io/DocumentTools/prompts/quarto/)
 - [Hsp90 demo repo](https://github.com/AttieLab-Systems-Genetics/Hsp90/tree/main/GTT) (with prompts for PowerPoint and Data Update)
 
 ### Thinking Big
@@ -175,7 +175,7 @@ Claude Code is the current innovation leader, but Gemini has the advantage of a
 license with UW-Madison that protects AI conversations from being harvested to
 “improve” their models.
 See more at
-[Document Tools: AI (Artificial Intelligence)](https://byandell.github.io/DocumentTools/AI.html).
+[Document Tools: AI (Artificial Intelligence)](https://byandell.github.io/DocumentTools/AI/).
 
 ## My Projects
 
