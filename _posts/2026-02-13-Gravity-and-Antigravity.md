@@ -137,8 +137,8 @@ which meant the master "machine friendly" data file needed to be updated.
 I came up with a natural language prompt to do this quickly,
 further automating the process. For reference see
 
-- [AI Prompt Examples: Powerpoint Presentation](https://byandell.github.io/DocumentTools/prompts/quarto/#2-automated-powerpoint-deck-generation-from-r-pipelines)
-- [PowerPoint prompt](https://byandell.github.io/DocumentTools/prompts/quarto/)
+- [AI Prompt Examples: Powerpoint Presentation](https://byandell.github.io/DocumentTools/AI/prompts/quarto/#2-automated-powerpoint-deck-generation-from-r-pipelines)
+- [PowerPoint prompt](https://byandell.github.io/DocumentTools/AI/prompts/quarto/)
 - [Hsp90 demo repo](https://github.com/AttieLab-Systems-Genetics/Hsp90/tree/main/GTT) (with prompts for PowerPoint and Data Update)
 
 ### Thinking Big
